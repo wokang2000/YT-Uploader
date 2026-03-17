@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Public tmp (generated videos)
+public/tmp/*.mp4
+public/tmp/*.mp3
+
+# SQLite database (local data, not for version control)
+/data/*.db
+/data/*.db-shm
+/data/*.db-wal
